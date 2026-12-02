@@ -112,12 +112,6 @@ static int wdt_ti_lpf3_install_timeout(const struct device *dev, const struct wd
 		return -ENOTSUP;
 	}
 
-#if defined(CONFIG_SOC_SERIES_CC23X1)
-	/* The watchdog always resets, so a no-reset request cannot be honored */
-	if ((cfg->flags & WDT_FLAG_RESET_MASK) == WDT_FLAG_RESET_NONE) {
-		return -ENOTSUP;
-	}
-#endif
 
 	data->reload = WDT_MS_TO_TICKS(cfg->window.max);
 	data->flags = cfg->flags;
