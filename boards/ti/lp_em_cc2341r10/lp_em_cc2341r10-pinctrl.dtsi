@@ -27,20 +27,6 @@
 		bias-disable;
 	};
 
-	spi0_pico_default: spi0_pico_default {
-		pinmux = <13 DIO13_SPI0_PICO>;
-		input-enable;
-		input-schmitt-enable;
-		bias-disable;
-	};
-
-	spi0_poci_default: spi0_poci_default {
-		pinmux = <12 DIO12_SPI0_POCI>;
-		input-enable;
-		input-schmitt-enable;
-		bias-disable;
-	};
-
 	spi0_mosi_default: spi0_mosi_default {
 		pinmux = <13 DIO13_SPI0_PICO>;
 		input-enable;
@@ -69,14 +55,14 @@
 		bias-disable;
 	};
 
-	spi0_pico_sleep: spi0_pico_sleep {
+	spi0_mosi_sleep: spi0_mosi_sleep {
 		pinmux = <13 DIO13_GPIO13>;
 		input-enable;
 		input-schmitt-enable;
 		bias-disable;
 	};
 
-	spi0_poci_sleep: spi0_poci_sleep {
+	spi0_miso_sleep: spi0_miso_sleep {
 		pinmux = <12 DIO12_GPIO12>;
 		input-enable;
 		input-schmitt-enable;

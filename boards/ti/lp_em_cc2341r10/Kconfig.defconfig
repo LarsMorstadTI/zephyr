@@ -6,6 +6,12 @@ rsource "../lpf3_common/Kconfig.defconfig"
 
 if BOARD_LP_EM_CC2341R10
 
+if BT
+config BT_LL_HEAP_SIZE
+	hex
+	default 0x1880
+endif # BT
+
 if PM
 # Power Management requires increased idle task stack size because of
 # stack usage introduced by "pm_state_set"
