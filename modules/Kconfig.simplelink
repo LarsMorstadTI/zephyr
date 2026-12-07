@@ -62,7 +62,7 @@ config HAS_CC27XXX20_SDK
 
 config SIMPLELINK_LPF3_TRACE
 	bool "LogSinkTrace support"
-	depends on SOC_SERIES_CC27XX || SOC_SERIES_CC23X0
+	depends on SOC_SERIES_CC27XX || SOC_SERIES_CC23X0 || SOC_SERIES_CC23X1
 	default n
 	help
 	  Enable LogSinkTrace for debugging and tracing purposes
